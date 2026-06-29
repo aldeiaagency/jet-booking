@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Jet privado en pista al atardecer</title>
+  <desc id="desc">Ilustracion editorial de un jet privado premium junto a una terminal ejecutiva.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0b1830"/>
+      <stop offset="0.48" stop-color="#33516a"/>
+      <stop offset="1" stop-color="#d3a767"/>
+    </linearGradient>
+    <linearGradient id="runway" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="0.52" stop-color="#263342"/>
+      <stop offset="1" stop-color="#7b6955"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#f7fbff"/>
+      <stop offset="0.56" stop-color="#cfd9e5"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#10243b"/>
+      <stop offset="1" stop-color="#03101f"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-30%" width="140%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="18"/>
+      <feOffset dx="0" dy="22"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.35"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1800" height="1000" fill="url(#sky)"/>
+  <circle cx="1398" cy="308" r="118" fill="#f5c879" opacity="0.74"/>
+  <path d="M0 560 C310 500 565 520 810 560 C1120 610 1420 555 1800 505 L1800 1000 L0 1000 Z" fill="#172334" opacity="0.62"/>
+  <path d="M0 640 L1800 572 L1800 1000 L0 1000 Z" fill="url(#runway)"/>
+  <path d="M0 820 C430 760 980 790 1800 700 L1800 1000 L0 1000 Z" fill="#101927" opacity="0.72"/>
+  <g opacity="0.34" stroke="#f5d394" stroke-width="6">
+    <path d="M845 834 L1330 795"/>
+    <path d="M1420 788 L1660 768"/>
+  </g>
+  <g opacity="0.28">
+    <rect x="1138" y="418" width="510" height="120" fill="#13243a"/>
+    <rect x="1186" y="456" width="70" height="82" fill="#d8e4ef" opacity="0.38"/>
+    <rect x="1284" y="456" width="70" height="82" fill="#d8e4ef" opacity="0.32"/>
+    <rect x="1382" y="456" width="70" height="82" fill="#d8e4ef" opacity="0.28"/>
+    <rect x="1480" y="456" width="70" height="82" fill="#d8e4ef" opacity="0.24"/>
+  </g>
+  <g filter="url(#softShadow)">
+    <path d="M520 604 C700 544 1032 505 1280 514 C1400 518 1504 548 1564 604 C1442 624 1270 627 1070 624 C836 620 650 618 520 604 Z" fill="url(#body)"/>
+    <path d="M1270 516 C1378 516 1487 548 1564 604 C1595 626 1568 650 1512 646 L1314 628 C1260 624 1235 578 1270 516 Z" fill="#edf4fb"/>
+    <path d="M666 576 C755 548 909 532 1060 530 C1130 530 1195 536 1240 546 C1210 570 1150 584 1063 588 C915 596 758 592 666 576 Z" fill="url(#glass)"/>
+    <path d="M705 571 C782 551 912 542 1028 540" fill="none" stroke="#4a6686" stroke-width="3" opacity="0.7"/>
+    <path d="M1048 530 L1118 338 C1131 304 1166 294 1192 318 L1328 516 Z" fill="#dfe8f0"/>
+    <path d="M1124 351 L1274 517 L1164 518 Z" fill="#c3cfdb"/>
+    <path d="M856 619 L646 785 C610 813 567 795 582 760 L698 602 Z" fill="#cbd6e2"/>
+    <path d="M1076 622 L985 778 C965 812 923 804 922 766 L937 621 Z" fill="#d7e1ea"/>
+    <path d="M1290 628 L1398 757 C1428 794 1394 826 1352 800 L1166 625 Z" fill="#cbd6e2"/>
+    <path d="M514 604 C421 612 348 604 300 585 C397 568 488 561 610 565 Z" fill="#f7fbff"/>
+    <circle cx="775" cy="738" r="34" fill="#0b1421"/>
+    <circle cx="775" cy="738" r="16" fill="#546272"/>
+    <circle cx="1310" cy="738" r="35" fill="#0b1421"/>
+    <circle cx="1310" cy="738" r="16" fill="#546272"/>
+    <path d="M628 618 C820 642 1190 643 1518 618" fill="none" stroke="#b59c6e" stroke-width="8" opacity="0.62"/>
+    <path d="M690 666 C885 689 1162 690 1408 666" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.42"/>
+  </g>
+  <g opacity="0.32">
+    <path d="M90 748 C360 704 640 702 840 730" stroke="#f3c976" stroke-width="2" fill="none"/>
+    <path d="M1180 704 C1410 678 1590 670 1750 678" stroke="#ffffff" stroke-width="2" fill="none"/>
+  </g>
+  <rect width="1800" height="1000" fill="#020713" opacity="0.12"/>
+</svg>

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jet Booking | Private Jet Charter Estimates</title>
+    <meta
+      name="description"
+      content="Check an indicative private jet charter estimate, explore empty-leg opportunities, and request confirmed live pricing through Villiers."
+    />
+    <link rel="preload" href="public/images/private-jet-hero.svg" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Jet Booking">
+        <span class="brand-mark">JB</span>
+        <span>Jet Booking</span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#how">How it works</a>
+        <a href="#empty-legs">Empty legs</a>
+        <a href="#estimate">Estimate</a>
+      </nav>
+      <a class="header-action" href="#estimate">Check route</a>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <img
+          class="hero-image"
+          src="public/images/private-jet-hero.svg"
+          alt="Private jet on an executive apron at sunset"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Independent private jet booking service</p>
+          <h1>Private jet estimates before confirmed pricing.</h1>
+          <p class="hero-copy">
+            Jet Booking helps travellers check an indicative charter range,
+            explore empty-leg opportunities, and request confirmed live pricing
+            through Villiers only when the route makes sense.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#estimate">Check your route</a>
+            <a class="secondary-button" href="#empty-legs">View empty legs</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-band" aria-label="Service indicators">
+        <div>
+          <span>Estimate</span>
+          <p>Indicative charter range first</p>
+        </div>
+        <div>
+          <span>Villiers</span>
+          <p>Confirmed pricing via trusted partner</p>
+        </div>
+        <div>
+          <span>Empty legs</span>
+          <p>Discounted repositioning flights</p>
+        </div>
+        <div>
+          <span>Global</span>
+          <p>Private aviation routes worldwide</p>
+        </div>
+      </section>
+
+      <section id="how" class="section service-section">
+        <div class="section-heading">
+          <p class="eyebrow">How it works</p>
+          <h2>A cleaner way to request private jet pricing.</h2>
+        </div>
+        <div class="service-grid">
+          <article>
+            <span class="icon-dot"></span>
+            <h3>Start with the route</h3>
+            <p>
+              Share origin, destination, date, passenger count and whether the
+              trip is one-way or return.
+            </p>
+          </article>
+          <article>
+            <span class="icon-dot"></span>
+            <h3>See an indicative range</h3>
+            <p>
+              We check the route estimate first, so you understand the likely
+              budget before asking operators for confirmed availability.
+            </p>
+          </article>
+          <article>
+            <span class="icon-dot"></span>
+            <h3>Request confirmed pricing</h3>
+            <p>
+              If the range works, your request can be escalated through
+              Villiers for confirmed live pricing and real aircraft options.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="empty-legs" class="section fleet-section">
+        <div class="section-heading">
+          <p class="eyebrow">Flexible dates</p>
+          <h2>Empty-leg opportunities for flexible travellers.</h2>
+        </div>
+        <div class="fleet-grid">
+          <article class="fleet-card">
+            <p class="fleet-kicker">What they are</p>
+            <h3>Repositioning flights</h3>
+            <p>
+              Empty legs are private aircraft flights already scheduled to move
+              without passengers. When your route fits, pricing can be much
+              more attractive than a full charter.
+            </p>
+          </article>
+          <article class="fleet-card featured">
+            <p class="fleet-kicker">Best fit</p>
+            <h3>Flexible travellers</h3>
+            <p>
+              Empty legs work best when you can adapt to a fixed aircraft,
+              route, date and departure window.
+            </p>
+          </article>
+          <article class="fleet-card">
+            <p class="fleet-kicker">Next step</p>
+            <h3>Check availability</h3>
+            <p>
+              Ask for current opportunities or share your preferred route and
+              date window so we can check whether a matching empty leg exists.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="estimate" class="quote-section">
+        <div class="quote-copy">
+          <p class="eyebrow">Route estimate</p>
+          <h2>Tell us the route. We start with the estimate.</h2>
+          <p>
+            This first step prepares the information needed for an indicative
+            range. Confirmed live pricing is requested only after you have seen
+            the estimate and choose to continue.
+          </p>
+          <div class="route-preview" aria-live="polite">
+            <span>Route preview</span>
+            <strong id="routeSummary">Origin -> destination</strong>
+          </div>
+        </div>
+        <form class="quote-form" id="quoteForm">
+          <div class="field-row">
+            <label>
+              Origin
+              <input id="origin" name="origin" type="text" placeholder="London or LHR" required />
+            </label>
+            <label>
+              Destination
+              <input id="destination" name="destination" type="text" placeholder="Nice or NCE" required />
+            </label>
+          </div>
+          <div class="field-row">
+            <label>
+              Date
+              <input name="date" type="date" required />
+            </label>
+            <label>
+              Passengers
+              <input name="passengers" type="number" min="1" max="18" value="4" required />
+            </label>
+          </div>
+          <label>
+            Trip type
+            <select name="flightType">
+              <option>One-way</option>
+              <option>Return</option>
+              <option>Multi-city</option>
+              <option>Flexible / empty leg</option>
+            </select>
+          </label>
+          <label>
+            Contact
+            <input name="contact" type="text" placeholder="Email or phone" required />
+          </label>
+          <label>
+            Notes
+            <textarea name="notes" rows="4" placeholder="Preferred time, luggage, pets, catering, accessibility..."></textarea>
+          </label>
+          <button class="primary-button form-button" type="submit">Prepare estimate request</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Jet Booking works independently with Villiers for confirmed private jet pricing.</p>
+      <a href="#home">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
