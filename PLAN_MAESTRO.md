@@ -550,6 +550,13 @@ Estado Hostinger:
 - Intento de Hostinger Horizons por API: bloqueado por falta de creditos Horizons.
 - Pendiente para publicar archivos: acceso hPanel/File Manager o FTP/SFTP, porque la API no permite subir landing estatica directamente desde este entorno.
 
+Estado GitHub:
+
+- Repositorio local inicializado en `alquiler-jets-privados`.
+- Commit inicial creado: `6464815`.
+- Workflow GitHub Pages creado en `.github/workflows/deploy-pages.yml`.
+- Pendiente para publicar: autenticacion GitHub. `gh` no esta logueado y su login web falla por proxy local; la conexion GitHub por API funciona, por lo que se puede completar con un token GitHub con permisos de repo.
+
 ### Fase CRM/automatizacion
 
 - Airtable.
